@@ -1,0 +1,7 @@
+{% extends 'layout.html' %}
+{% block title %}Панель{% endblock %}
+{% block content %}
+  <h2>Панель пользователя</h2>
+  <p>Привет, {{ current_user.username }}!</p>
+  <p>Email: {{ current_user.email }}</p>
+{% endblock %}
